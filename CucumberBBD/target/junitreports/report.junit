@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="0.276" tests="5" skipped="0" failures="5" errors="0" timestamp="2026-05-26T09:05:29.928815200Z">
+<testcase classname="Validate End To End Shopping Workflow" name="Verify customer can complete shopping workflow successfully - #1.1" time="0.047">
+<failure type="java.lang.NullPointerException" message="Cannot invoke &quot;org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)&quot; because &quot;this.driver&quot; is null">
+<![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+	at Pages.EcommercePOM.openLoginPage(EcommercePOM.java:56)
+	at StepDefination.EcommerceStep.open_site(EcommerceStep.java:29)
+	at ✽.login page should be open in default browser(file:///E:/java/CucumberBBD/src/test/resources/features/Ecommerce.feature:6)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login page should be open in default browser..........................failed
+When click on email address field and add valid email "himanshu2608@gmail.com".skipped
+And then click on password field and enter valid "Himanshu123"..............skipped
+And now click on login button "success".....................................skipped
+Then login successfully and redirect to ninja home page.....................skipped
+When ninja search input field receives "iphone".............................skipped
+Then ninja custom product list matches criteria.............................skipped
+When user clicks on add to cart button for the item.........................skipped
+Then product should be added to cart successfully...........................skipped
+When user clicks on the black shopping cart button..........................skipped
+And clicks on the checkout option...........................................skipped
+Then user should be redirected to the checkout page.........................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Validate End To End Shopping Workflow" name="Verify customer can complete shopping workflow successfully - #1.2" time="0.015">
+<failure type="java.lang.NullPointerException" message="Cannot invoke &quot;org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)&quot; because &quot;this.driver&quot; is null">
+<![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+	at Pages.EcommercePOM.openLoginPage(EcommercePOM.java:56)
+	at StepDefination.EcommerceStep.open_site(EcommerceStep.java:29)
+	at ✽.login page should be open in default browser(file:///E:/java/CucumberBBD/src/test/resources/features/Ecommerce.feature:6)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login page should be open in default browser..........................failed
+When click on email address field and add valid email "himanshu2608@gmail.com".skipped
+And then click on password field and enter valid "Himanshu123"..............skipped
+And now click on login button "success".....................................skipped
+Then login successfully and redirect to ninja home page.....................skipped
+When ninja search input field receives "macbook"............................skipped
+Then ninja custom product list matches criteria.............................skipped
+When user clicks on add to cart button for the item.........................skipped
+Then product should be added to cart successfully...........................skipped
+When user clicks on the black shopping cart button..........................skipped
+And clicks on the checkout option...........................................skipped
+Then user should be redirected to the checkout page.........................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Validate End To End Shopping Workflow" name="Verify customer can complete shopping workflow successfully - #1.3" time="0.011">
+<failure type="java.lang.NullPointerException" message="Cannot invoke &quot;org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)&quot; because &quot;this.driver&quot; is null">
+<![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+	at Pages.EcommercePOM.openLoginPage(EcommercePOM.java:56)
+	at StepDefination.EcommerceStep.open_site(EcommerceStep.java:29)
+	at ✽.login page should be open in default browser(file:///E:/java/CucumberBBD/src/test/resources/features/Ecommerce.feature:6)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login page should be open in default browser..........................failed
+When click on email address field and add valid email "himanshu2608@gmail.com".skipped
+And then click on password field and enter valid "Himanshu123"..............skipped
+And now click on login button "success".....................................skipped
+Then login successfully and redirect to ninja home page.....................skipped
+When ninja search input field receives "samsung"............................skipped
+Then ninja custom product list matches criteria.............................skipped
+When user clicks on add to cart button for the item.........................skipped
+Then product should be added to cart successfully...........................skipped
+When user clicks on the black shopping cart button..........................skipped
+And clicks on the checkout option...........................................skipped
+Then user should be redirected to the checkout page.........................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Validate End To End Shopping Workflow" name="Verify customer can complete shopping workflow successfully - #1.4" time="0.01">
+<failure type="java.lang.NullPointerException" message="Cannot invoke &quot;org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)&quot; because &quot;this.driver&quot; is null">
+<![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+	at Pages.EcommercePOM.openLoginPage(EcommercePOM.java:56)
+	at StepDefination.EcommerceStep.open_site(EcommerceStep.java:29)
+	at ✽.login page should be open in default browser(file:///E:/java/CucumberBBD/src/test/resources/features/Ecommerce.feature:6)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login page should be open in default browser..........................failed
+When click on email address field and add valid email "himanshu2608@gmail.com".skipped
+And then click on password field and enter valid "Himanshu123"..............skipped
+And now click on login button "success".....................................skipped
+Then login successfully and redirect to ninja home page.....................skipped
+When ninja search input field receives "camera".............................skipped
+Then ninja custom product list matches criteria.............................skipped
+When user clicks on add to cart button for the item.........................skipped
+Then product should be added to cart successfully...........................skipped
+When user clicks on the black shopping cart button..........................skipped
+And clicks on the checkout option...........................................skipped
+Then user should be redirected to the checkout page.........................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Validate End To End Shopping Workflow" name="Verify customer can complete shopping workflow successfully - #1.5" time="0.008">
+<failure type="java.lang.NullPointerException" message="Cannot invoke &quot;org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)&quot; because &quot;this.driver&quot; is null">
+<![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+	at Pages.EcommercePOM.openLoginPage(EcommercePOM.java:56)
+	at StepDefination.EcommerceStep.open_site(EcommerceStep.java:29)
+	at ✽.login page should be open in default browser(file:///E:/java/CucumberBBD/src/test/resources/features/Ecommerce.feature:6)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login page should be open in default browser..........................failed
+When click on email address field and add valid email "himanshu2608@gmail.com".skipped
+And then click on password field and enter valid "Himanshu123"..............skipped
+And now click on login button "success".....................................skipped
+Then login successfully and redirect to ninja home page.....................skipped
+When ninja search input field receives "laptop".............................skipped
+Then ninja custom product list matches criteria.............................skipped
+When user clicks on add to cart button for the item.........................skipped
+Then product should be added to cart successfully...........................skipped
+When user clicks on the black shopping cart button..........................skipped
+And clicks on the checkout option...........................................skipped
+Then user should be redirected to the checkout page.........................skipped
+]]></system-out>
+</testcase>
+</testsuite>
